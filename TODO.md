@@ -54,7 +54,7 @@ set_jigsaw_block
 set_structure_block  
 set_test_block  
 sign_update  
-test_instance_block_action
+test_instance_block_action  
 use_item_on
 
 ## Handled Packets
