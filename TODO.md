@@ -1,7 +1,7 @@
 # TODO
 - Handle 100% of position related packets  
 - Make sure every position related packet makes it on this list (i missed some)  
-- Find any possible limitations and add them to the [list](https://github.com/DrPerkyLegit/Geyser-CordSplit/wiki/Limitations)
+- Find any possible limitations and add them to the [list of limitations](https://github.com/DrPerkyLegit/Geyser-CordSplit/wiki/Limitations)
 
 ## Unhandled Packets
 https://minecraft.wiki/w/Java_Edition_protocol/Packets
