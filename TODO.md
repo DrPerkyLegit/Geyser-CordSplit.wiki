@@ -2,7 +2,9 @@
 - Handle 100% of position related packets  
 - Make sure every position related packet makes it on this list (i missed some)  
 - Find any possible limitations and add them to the [list of limitations](https://github.com/DrPerkyLegit/Geyser-CordSplit/wiki/Limitations)
-- Rewrite entire event system to be more like spigot events, should allow 2 funcs, one that takes base event, one takes geyser connection and direct packet, like ServerboundMovePlayerPosPacket
+- Rewrite entire event system to be more like spigot events, should allow 2 funcs, one that takes base event, one takes geyser connection and direct packet, like ServerboundMovePlayerPosPacket  
+- Find a way to show the bedrock client the actual cords (maybe with jsonui and bossbar)  
+
 
 ## Unhandled Packets
 https://minecraft.wiki/w/Java_Edition_protocol/Packets
