@@ -1,1 +1,44 @@
-s
+# TODO
+- Handle 100% of position related packets  
+- Make sure every position related packet makes it on this list (i missed some)  
+- Find any possible limitations and add them to the [list]()
+
+## Unhandled Packets
+https://minecraft.wiki/w/Java_Edition_protocol/Packets
+### Clientbound
+
+section_blocks_update  
+sound  
+move_entity_pos  
+move_entity_pos_rot  
+add_entity  
+block_destruction  
+block_entity_data  
+block_event  
+block_update  
+damage_event  
+entity_position_sync  
+explode  
+initialize_border  
+level_event  
+level_particles  
+map_item_data  
+move_minecart_along_track  
+move_vehicle  
+open_sign_editor  
+player_look_at  
+player_position  
+set_border_center  
+set_chunk_cache_center  
+set_default_spawn_position  
+teleport_entity  
+chunks_biomes  
+forget_level_chunk  
+level_chunk_with_light  
+light_update  
+set_chunk_cache_center  
+
+### Serverbound
+
+
+## Handled Packets
