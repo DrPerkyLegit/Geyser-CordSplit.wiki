@@ -29,23 +29,20 @@ move_minecart_along_track
 move_vehicle  
 open_sign_editor  
 player_look_at  
-player_position  
 set_border_center  
 set_chunk_cache_center  
 set_default_spawn_position  
 teleport_entity  
 chunks_biomes  
 forget_level_chunk  
-level_chunk_with_light  
+
 light_update  
-set_chunk_cache_center  
+
 
 ### Serverbound
 block_entity_tag_query  
 interact  
 jigsaw_generate  
-move_player_pos  
-move_player_pos_rot  
 move_vehicle  
 pick_item_from_block  
 player_action  
@@ -58,3 +55,12 @@ test_instance_block_action
 use_item_on
 
 ## Handled Packets
+
+### Clientbound
+player_position  
+set_chunk_cache_center  
+level_chunk_with_light  
+
+### Serverbound
+move_player_pos  
+move_player_pos_rot  
